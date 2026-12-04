@@ -1,0 +1,7 @@
+# OS / 编辑器临时文件（扩展源码本身全部入库）
+Thumbs.db
+desktop.ini
+.DS_Store
+*.swp
+.idea/
+.vscode/
